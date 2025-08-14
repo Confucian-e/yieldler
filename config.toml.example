@@ -1,0 +1,9 @@
+[Network.bsc]
+chain_id = 56
+rpc_url = "https://bsc.therpc.io"
+vaults = ["0x69A93DbAB609266af96f05658b2e22d020de2E19"]
+
+[Network.avax]
+chain_id = 43114
+rpc_url = "https://avalanche-c-chain-rpc.publicnode.com"
+vaults = ["0x39dE0f00189306062D79eDEC6DcA5bb6bFd108f9"]
