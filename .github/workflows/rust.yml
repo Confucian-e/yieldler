@@ -68,14 +68,5 @@ jobs:
         with:
           prefix-key: "test"
 
-      - name: Install Foundry
-        uses: foundry-rs/foundry-toolchain@v1
-        with:
-          version: nightly
-
-      - name: Build the contract artifacts
-        run: forge soldeer install && forge update && forge build --sizes
-        working-directory: contracts
-
       - name: Run tests
         run: cargo test --verbose
